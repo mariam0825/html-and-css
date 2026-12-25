@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eleanor Creams — Skincare Hero Section</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="hero-wrapper">
+    <!-- Left Main Hero Area -->
+    <section class="hero-main">
+      <!-- Top Navigation -->
+      <header class="navbar">
+        <a href="#" class="logo">ELEANOR</a>
+        <nav class="nav-links">
+          <a href="#">Product</a>
+          <a href="#">Features</a>
+          <a href="#">Reviews</a>
+          <a href="#">About Us</a>
+        </nav>
+      </header>
+
+      <!-- Hero Body Content -->
+      <div class="hero-content">
+        <div class="text-column">
+          <h1>Discover<br>Radiant Beauty<br>with Eleanor<br>Creams</h1>
+          <p class="subtitle">
+            At Eleanor, we believe that beauty is timeless and unique to each individual. Our mission is to help you embrace your natural radiance, enhancing the beauty that's already within you.
+          </p>
+          <a href="#" class="btn-primary">Buy Now</a>
+        </div>
+
+        <!-- Center Model & Decorative Shapes -->
+        <div class="visual-column">
+          <div class="orange-circle"></div>
+          <!-- Replace with your exported transparent PNG model image from Figma -->
+          <img 
+            src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=80" 
+            alt="Skincare Model" 
+            class="model-image"
+          >
+          <!-- Vertical Split Line Overlay -->
+          <div class="split-line"></div>
+
+          <!-- Floating Review Card -->
+          <div class="review-card">
+            <div class="avatars">
+              <div class="avatar rating-badge">
+                <i class="fa-solid fa-star"></i>
+                <span>4.9</span>
+              </div>
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Customer" class="avatar">
+            </div>
+            <p class="review-label">High Rating<br>Reviews</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Sidebar Panel -->
+    <aside class="hero-sidebar">
+      <!-- Top Action Icons -->
+      <div class="sidebar-top-icons">
+        <button aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+        <button aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <!-- Product Details Accordion -->
+      <div class="product-details">
+        <h2>Product Details</h2>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>Description</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>Nutrition</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+
+        <div class="accordion-item active">
+          <div class="accordion-header">
+            <span>Ingredients</span>
+            <i class="fa-solid fa-chevron-up"></i>
+          </div>
+          <p class="accordion-body">
+            Hyaluronic Acid, Rosehip Oil, Retinol, Vitamin C, Green Tea Extract
+          </p>
+        </div>
+
+        <!-- Pagination Slider Controls -->
+        <div class="slider-controls">
+          <button class="circle-btn" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="progress-bar">
+            <span class="progress-fill"></span>
+          </div>
+          <button class="circle-btn" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Bottom Product Showcase -->
+      <div class="product-showcase">
+        <div class="product-banner">
+          <span>Organic Based Water Gel</span>
+        </div>
+        <div class="product-image-box">
+          <!-- Replace with your exported cream tube PNG from Figma -->
+          <img 
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" 
+            alt="Eleanor Cream Tube" 
+            class="product-tube"
+          >
+        </div>
+      </div>
+    </aside>
+  </main>
+
+</body>
+</html>

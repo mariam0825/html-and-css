@@ -112,32 +112,68 @@
             <h3>Request A Free Consultation</h3>
             <p>Complete The Form Below SO That Our Consultants Will Contact You.</p>
             <form>
-                <div class="form-group-row">
-                    <div class="form-group">
-                        <label>Full name</label>
-                        <input type="text" placeholder="Full name">
-                    </div>
-                    <div class="form-group">
-                        <label>Email</label>
-                        <input type="email" placeholder="Soroushnorozyui@gmail.com">
-                    </div>
-                </div>
-                <div class="form-group-row">
-                    <div class="form-group">
-                        <label>State</label>
-                        <select>
-                            <option>Arizona</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label>Industry</label>
-                        <select>
-                            <option>Select</option>
-                        </select>
-                    </div>
-                </div>
-                <button type="submit" class="btn-primary submit-btn">Submite</button>
-            </form>
+    <div class="form-group-row">
+        <div class="form-group">
+            <label>Full name</label>
+            <input type="text" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="Mariam@gmail.com" required>
+        </div>
+    </div>
+
+    <div class="form-group-row">
+        <div class="form-group">
+            <label>Select Service</label>
+            <select required>
+                <option value="" disabled selected>Select a service</option>
+                <option>1. Guardianship Of Children</option>
+                <option>2. Helping The Elderly</option>
+                <option>3. Buying Food And Clothes</option>
+                <option>4. Career Counseling & Jobs</option>
+                <option>5. Financial Aid Support</option>
+                <option>6. Legal Assistance</option>
+                <option>7. Healthcare & Medical Help</option>
+                <option>8. Housing & Shelter Support</option>
+                <option>9. Educational Programs</option>
+                <option>10. Community Volunteering</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Industry</label>
+            <select required>
+                <option value="" disabled selected>Select industry</option>
+                <option>1. Technology</option>
+                <option>2. Healthcare</option>
+                <option>3. Education</option>
+                <option>4. Finance & Banking</option>
+                <option>5. Non-Profit & Charity</option>
+                <option>6. Retail & E-commerce</option>
+                <option>7. Real Estate</option>
+                <option>8. Manufacturing</option>
+                <option>9. Legal Services</option>
+                <option>10. Other / General</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Row 3: State Dropdown -->
+    <div class="form-group-row">
+        <div class="form-group">
+            <label>State</label>
+            <select>
+                <option>Arizona</option>
+                <option>California</option>
+                <option>New York</option>
+                <option>Texas</option>
+                <option>Florida</option>
+            </select>
+        </div>
+    </div>
+
+    <button type="submit" class="btn-primary submit-btn">Submite</button>
+</form>
         </div>
     </section>
 

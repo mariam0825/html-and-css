@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariam TodoList</title>
+    <link rel="stylesheet" href="./index.css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <div id="page-banner">
+          <h1 class="title">Mariam TodoList</h1>
+          <p>Things TodoList</p>
+          <form id="search-tasks">
+            <input type="text" name="search" placeholder="What needs to be done..." />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+      </header>
+
+      <div id="task-list">
+        <h2 class="title">TodoList Tasks</h2>
+
+        <!-- Filter Boxes -->
+        <div class="filter-boxes">
+          <button type="button" class="filter-btn active" data-filter="all">All Tasks (<span id="count-all">0</span>)</button>
+          <button type="button" class="filter-btn" data-filter="active">Active (<span id="count-active">0</span>)</button>
+          <button type="button" class="filter-btn" data-filter="completed">Completed (<span id="count-completed">0</span>)</button>
+          <button type="button" class="filter-btn" data-filter="personal">Personal Tasks (<span id="count-personal">0</span>)</button>
+        </div>
+
+        <p id="empty-message">No tasks yet. Add a task below to get started!</p>
+
+        <ul></ul>
+      </div>
+
+      <form id="add-task">
+        <input type="text" id="task-input" placeholder="Add a task..." required />
+        <select id="task-category">
+          <option value="work">Work</option>
+          <option value="personal">Personal</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <script src="index.js" defer></script>
+  </body>
+</html>
