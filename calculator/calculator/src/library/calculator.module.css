@@ -1,0 +1,68 @@
+body{
+    font-family: Tahoma;
+    color: #444;
+    letter-spacing: 1px;
+}
+
+h1, h2{
+    font-weight: normal;
+}
+
+.wrapper {
+    min-height: 100vh;
+    background: #f4f0f5;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.pageBanner {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.title {
+    color: pink;
+    font-size: 32px;
+}
+
+.pageBanner input {
+    width: 300px;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #702963;
+    border-radius: 8px;
+}
+
+.calculator {
+    width: 320px;
+    margin: auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #eee5f0;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: #d9c3df;
+}
+
+.buttons .equal {
+    background: #702963;
+    color: white;
+    grid-column: span 2;
+}
